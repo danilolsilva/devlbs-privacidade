@@ -3,3 +3,4 @@
 - [Morse Gym](https://danilolsilva.github.io/devlbs-privacidade/morse-gym/)
 - [Pubpane](https://danilolsilva.github.io/devlbs-privacidade/pubpane/)
 - [Fotohora](https://danilolsilva.github.io/devlbs-privacidade/fotohora/)
+- [Cuepane](https://danilolsilva.github.io/devlbs-privacidade/cuepane/)
