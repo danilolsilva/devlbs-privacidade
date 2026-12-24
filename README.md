@@ -5,3 +5,4 @@
 - [Fotohora](https://danilolsilva.github.io/devlbs-privacidade/fotohora/)
 - [Cuepane](https://danilolsilva.github.io/devlbs-privacidade/cuepane/)
 - [Letterpane](https://danilolsilva.github.io/devlbs-privacidade/letterpane/)
+- [Padlume](https://danilolsilva.github.io/devlbs-privacidade/padlume/)
