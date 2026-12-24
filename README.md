@@ -1,3 +1,4 @@
 # Privacy policies of the DevLbs apps
 
 - [Morse Gym](https://danilolsilva.github.io/devlbs-privacidade/morse-gym/)
+- [Pubpane](https://danilolsilva.github.io/devlbs-privacidade/pubpane/)
