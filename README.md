@@ -4,3 +4,4 @@
 - [Pubpane](https://danilolsilva.github.io/devlbs-privacidade/pubpane/)
 - [Fotohora](https://danilolsilva.github.io/devlbs-privacidade/fotohora/)
 - [Cuepane](https://danilolsilva.github.io/devlbs-privacidade/cuepane/)
+- [Letterpane](https://danilolsilva.github.io/devlbs-privacidade/letterpane/)
